@@ -10,16 +10,20 @@
   <a href="https://github.com/sonarmahi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-👨‍💻 About Me
+---
+
+## 👨‍💻 About Me
 
 - 🎓 MCA student at **Parul University**, Vadodara, Gujarat
 - 💻 Aspiring **Full Stack Developer** who loves building real-world projects
 - 🌱 Currently learning **React**, **Node.js**, and modern web development
-- 🛠️ I build with PHP, JavaScript, React, Java, and C#
+- 🛠️ I build with Python, PHP, JavaScript, React, Java, and C#
 - 📍 Based in Vadodara, India
 - 🤝 Open to internships and junior developer roles
 
- 🚀 Tech Stack
+---
+
+## 🚀 Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -36,7 +40,9 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
- 📌 Featured Projects
+---
+
+## 📌 Featured Projects
 
 <table>
   <tr>
@@ -92,7 +98,9 @@
   </tr>
 </table>
 
-📊 GitHub Stats
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonarmahi&show_icons=true&hide_border=true&theme=tokyonight" alt="Sonar Mahi GitHub stats">
@@ -107,7 +115,9 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sonarmahi&hide_border=true&theme=tokyo-night" alt="Contribution activity graph" width="95%">
 </p>
 
- 🎯What I'm Working On
+---
+
+## 🎯 What I'm Working On
 
 - Building more full stack projects with **React + APIs**
 - Improving my **data structures and algorithms** skills
