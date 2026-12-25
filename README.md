@@ -3,6 +3,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&height=50&lines=MCA+Student+at+Parul+University;Aspiring+Full+Stack+Developer;React+%7C+PHP+%7C+Python+%7C+C%23" alt="Typing intro">
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sonarmahi&label=Profile%20views&color=2F81F7&style=flat-square" alt="Profile views">
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sonar-mahi-819a46317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -38,6 +41,7 @@
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Open%20to%20Internships-2EA043?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to internships">
 </p>
 
 ---
@@ -101,7 +105,9 @@
 ---
 
 ## 📊 GitHub Stats
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonarmahi&theme=tokyonight" alt="GitHub profile summary">
+</p>
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonarmahi&show_icons=true&hide_border=true&theme=tokyonight" alt="Sonar Mahi GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonarmahi&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
